@@ -3,7 +3,7 @@
 The initial and very quick layout had a lot of fields that were used in the MO State form in the client record.
 We are moving to a partition, so we are deleting them from the client record.  They will be added back to another record
 at a later time.  
-Also, we are in the process of renaming things
+Also, we to do the following renames in the database soon:
 
 * Client -> Applicant
 * Convictions -> Cases
