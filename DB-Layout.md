@@ -5,7 +5,7 @@ We are moving to a partition, so we are deleting them from the client record.  T
 at a later time.  
 Also, we to do the following renames in the database soon:
 
-* Client -> Applicant
-* Convictions -> Cases
+* Client = Applicant
+* Convictions = Cases
 
 ![Primary Tables](https://github.com/codeforkansascity/cmr-clinic-admin-api/blob/develop/doc/CMR%20DB%20Primary%20Tables.png)
