@@ -1,6 +1,10 @@
 
 # API Authentication
 
+PLEASE NOTE: the API's have not been maintained for about a year.
+You will find the routes in `routes/api.php`.
+The API controllers are in `app/Http/Controllers/API`
+
 ## Setup APP_URL in the .env file
 
 ```
