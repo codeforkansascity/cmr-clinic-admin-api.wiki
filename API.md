@@ -37,7 +37,7 @@ PASSWORD_CLIENT_ID=2
 TEST_API_TOKEN="eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1Ni..."
 ````
 
-## Test the API
+## Test the API - For Server to Server connection
 In OSX not your Vagrant box
 
 ````
