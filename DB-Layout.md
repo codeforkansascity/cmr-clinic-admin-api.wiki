@@ -8,4 +8,4 @@ Also, we to do the following renames in the database soon:
 * Client = Applicant
 * Convictions = Cases
 
-![Primary Tables](https://github.com/codeforkansascity/cmr-clinic-admin-api/blob/develop/doc/CMR%20DB%20Primary%20Tables.png)
+![2020-feb](https://user-images.githubusercontent.com/447024/74696631-c4c2f000-51bd-11ea-92cf-711c0c30a0eb.png)
