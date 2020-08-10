@@ -9,7 +9,7 @@ Information about the Applicant
 
 Word Var | Example | Description | App Var
 --- | --- | --- | ---
-«Case_Heading» | IN THE 16TH CIRCUIT JUDICIAL CIRCUIT, JACKSON COUNTY, MISSOURI | Ciruit Court name + County | Court: Clinton
+«Case_Heading» | IN THE 16TH JUDICIAL CIRCUIT, JACKSON COUNTY, MISSOURI | Ciruit Court name + County might be Independence | Court: Clinton
 «PetitionerCurrentNameFull», | Jane Eyre Doe | | Full Name
 «ArrestingAgency» * | Jackson County, Missouri Prosecutor; 450 Belinda Drive, Suite 301; Kansas City, MO 65553 | | Services sorted and uniq
 «CounselOrProSeStatement» | by and through counsel Pablo Picasso of Bangles and Jangles LC | | Missing
@@ -50,6 +50,12 @@ Word Var | Example | Description | App Var
 
 ## «PreviousExpungementLanguage»  
 
+If no previous expungement 
+
+this text
+
+If a previous use the following 
+
 [Petitioner has not previously been granted an expungement in this state][Petitioner was granted a previous expungement on (date of expungement) in ( ) County, Missouri, of the following offense(s) (prior offenses), (a felony, misdemeanor, or infraction). If granted expungement as sought in this case, Petitioner will not exceed the maximum limitations of §610.140.12 RSMo.
 
 Word Var | Example | Description | App Var
@@ -83,13 +89,15 @@ Word Var | Example | Description | App Var
 
 ## Appropriate Time
 
+Special logic for arrest only.
+
 The appropriate amount of time has elapsed since   [the arrest and/or ] completion of the authorized disposition imposed for each offense that Petitioner is seeking to have expunged, in that it has been at least seven years since completion of any felony offense or at least three years since completion of any misdemeanor, infraction, or ordinance violation.
 
 Word Var | Example | Description | App Var
 --- | --- | --- | ---
 | [the arrest and/or ] |
 
-## xx
+## 7/3 year clock
 
 Petitioner has not been found guilty of any other misdemeanor or felony, not including violations of the traffic regulations provided under chapters 304 and 307, RSMo. during the time period specified for the underlying [offense violation, or infraction] in Section 610.140.1 RSMo.
 
