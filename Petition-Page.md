@@ -54,27 +54,40 @@ Word Var | Example | Description | App Var
 
 Word Var | Example | Description | App Var
 --- | --- | --- | ---
+(date of expungement) |
+county |
+(prior offenses) |
+(a felony, misdemeanor, or infraction) |
 
-## xxx
+
+
+## CDL
 
 None of the aforesaid arrests or convictions involved the operation of a commercial vehicle and Petitioner is not a holder of a commercial driver’s license, nor is he required to possess a commercial driver’s license by this state or any other state. 
 
 Word Var | Example | Description | App Var
 --- | --- | --- | ---
+| | | Add CDL
 
-## xx
+## Completion Date(s)
 
-Petitioner completed the authorized disposition for the offense sought to be expunged on [Offense Completion Date] or Petitioner completed the authorized disposition for Offense A on [Offense A Completion Date] and for Offense B on [Offense B Completion Date].
+Petitioner completed the authorized disposition for the offense sought to be expunged on [Offense Completion Date] 
+
+or 
+
+Petitioner completed the authorized disposition for Offense A on [Offense A Completion Date] and for Offense B on [Offense B Completion Date].
 
 Word Var | Example | Description | App Var
 --- | --- | --- | ---
+[Offense Completion Date] A & B |
 
-## xx
+## Appropriate Time
 
 The appropriate amount of time has elapsed since   [the arrest and/or ] completion of the authorized disposition imposed for each offense that Petitioner is seeking to have expunged, in that it has been at least seven years since completion of any felony offense or at least three years since completion of any misdemeanor, infraction, or ordinance violation.
 
 Word Var | Example | Description | App Var
 --- | --- | --- | ---
+| [the arrest and/or ] |
 
 ## xx
 
@@ -82,6 +95,7 @@ Petitioner has not been found guilty of any other misdemeanor or felony, not inc
 
 Word Var | Example | Description | App Var
 --- | --- | --- | ---
+[offense violation, or infraction] |
 
  
 
