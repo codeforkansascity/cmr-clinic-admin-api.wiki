@@ -52,21 +52,36 @@ Word Var | Example | Description | App Var
 
 [Petitioner has not previously been granted an expungement in this state][Petitioner was granted a previous expungement on (date of expungement) in ( ) County, Missouri, of the following offense(s) (prior offenses), (a felony, misdemeanor, or infraction). If granted expungement as sought in this case, Petitioner will not exceed the maximum limitations of §610.140.12 RSMo.
 
+Word Var | Example | Description | App Var
+--- | --- | --- | ---
+
 ## xxx
 
-7.	     None of the aforesaid arrests or convictions involved the operation of a commercial vehicle and Petitioner is not a holder of a commercial driver’s license, nor is he required to possess a commercial driver’s license by this state or any other state. 
+None of the aforesaid arrests or convictions involved the operation of a commercial vehicle and Petitioner is not a holder of a commercial driver’s license, nor is he required to possess a commercial driver’s license by this state or any other state. 
+
+Word Var | Example | Description | App Var
+--- | --- | --- | ---
 
 ## xx
 
 Petitioner completed the authorized disposition for the offense sought to be expunged on [Offense Completion Date] or Petitioner completed the authorized disposition for Offense A on [Offense A Completion Date] and for Offense B on [Offense B Completion Date].
 
+Word Var | Example | Description | App Var
+--- | --- | --- | ---
+
 ## xx
 
 The appropriate amount of time has elapsed since   [the arrest and/or ] completion of the authorized disposition imposed for each offense that Petitioner is seeking to have expunged, in that it has been at least seven years since completion of any felony offense or at least three years since completion of any misdemeanor, infraction, or ordinance violation.
 
+Word Var | Example | Description | App Var
+--- | --- | --- | ---
+
 ## xx
 
 Petitioner has not been found guilty of any other misdemeanor or felony, not including violations of the traffic regulations provided under chapters 304 and 307, RSMo. during the time period specified for the underlying [offense violation, or infraction] in Section 610.140.1 RSMo.
+
+Word Var | Example | Description | App Var
+--- | --- | --- | ---
 
  
 
