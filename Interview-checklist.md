@@ -1,9 +1,4 @@
----
-title: Interview checklist
-description: Helpful reminders for moderating interviews
-layout: page
-permalink: /interview-checklist/
----
+
 
 # From 18f
 
