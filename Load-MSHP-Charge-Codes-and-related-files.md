@@ -18,7 +18,8 @@
 
 ## May2021ChargeCodeManual.csv
 
-Unique Statute Numbers - 1,227
+Records: 2,642
+Unique Statute Numbers: 1,227
 
 
 
