@@ -3,10 +3,10 @@
 
 
 
-| File | Lines | Table | Records |
-| ----- | ----- | ---- | ---- |
-|  May2021ChargeCodeManual-cleaned.csv |  2975 |  import_mshp_charge_code_manuals | 2642 |
-| ChargeCodeCSV2021-5-3.csv    |  8273 |  import_charge_codes | 8270 |
+| File | Lines | Table | Records | Statutes |
+| ----- | ----- | ---- | ---- | ---- | 
+|  May2021ChargeCodeManual-cleaned.csv |  2975 |  import_mshp_charge_code_manuals | 2642 | 1,227 |
+| ChargeCodeCSV2021-5-3.csv    |  8273 |  import_charge_codes | 8270 | 1,584 (some ORD) |
 |  NCICCSV2021-5-3.csv         |   453 |  import_ncics |  453 |
 | NCICModifiersCSV2021-5-3.csv | 19957 | import_ncic_modifiers | 19957 |
 
