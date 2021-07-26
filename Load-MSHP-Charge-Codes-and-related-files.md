@@ -20,8 +20,9 @@
 
 | Attribute | CC Manual | CC |
 | ---- | ---- | ---- |
-| F / A | 38 | --- |
-| sor | 55 |  |
+| Chapters | 213 | 256 |
+| F / A | 38 | 60 |
+| sor | 55 |  n/a |
 
 ## May2021ChargeCodeManual.csv
 
