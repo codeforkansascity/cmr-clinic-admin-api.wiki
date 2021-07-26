@@ -24,7 +24,7 @@ Unique Statute Numbers: 1,227
 
 
 
-Type and Class
+## Type and Class
 
 | type_class | count(*) |
 | ---------- | --------|
@@ -42,7 +42,8 @@ Type and Class
 | M / UN     |      244 |
 
 
-DNA - Indicates whether the offense requires the collection of DNA.
+## DNA
+Indicates whether the offense requires the collection of DNA.
 * “A” identifies offenses requiring the collection of DNA upon arrest.
 * “C” identifies offenses requiring the collection of DNA upon conviction.
 * “S” identifies offenses requiring the collection of DNA if the subject is registering as a sex offender.
@@ -58,7 +59,7 @@ DNA - Indicates whether the offense requires the collection of DNA.
 | S     |        2 |
 
 
-SOR - (Sex Offender Registration) – 
+## SOR (Sex Offender Registration)  
 * A “Y” (yes) in this column indicates that registration as a sex offender is required upon conviction.
 * An “N” (no) indicates that the charge does not require registration as a sex offender.
 
@@ -67,7 +68,8 @@ SOR - (Sex Offender Registration) –
 | N   |     2539 |
 | Y   |      103 |
 
-ROC - (Record of Conviction) This column identifies offenses reportable to the Department of Revenue upon conviction. 
+## ROC - (Record of Conviction) 
+This column identifies offenses reportable to the Department of Revenue upon conviction. 
 * A “Y” (yes) indicates the offense is reportable to DOR. 
 * An “N” (no) indicates the offense is not reportable to DOR. 
 * An asterisk “*” indicates the offense is reportable to DOR if the offense occurred while operating a motor vehicle.
@@ -80,13 +82,14 @@ ROC - (Record of Conviction) This column identifies offenses reportable to the D
 | N   |     2353 |
 | Y   |      242 |
 
-State Modifier - The State Modifier is the final digit of the charge code. Only the state modifiers listed with each charge are applicable. Available state modifiers are:
+## State Modifier
+The State Modifier is the final digit of the charge code. Only the state modifiers listed with each charge are applicable. Available state modifiers are:
 * 0 - Not Applicable, 
 * 1 - Attempt, 
 * 2 - Accessory. 
 
 | state_mod | count(*) |
-+-----------+----------+
+| --- | -------- |
 | 0         |      782 |
 | 0 1       |       28 |
 | 0 1 2     |     1748 |
