@@ -16,6 +16,13 @@
 * file are in `pdata`
 * `May2021ChargeCodeManual-cleaned.csv` was created from `May2021ChargeCodeManual.csv` by filtering out heading lines.
 
+
+
+| Attribute | CC Manual | CC |
+| ---- | ---- | ---- |
+| F / A | 38 | --- |
+| sor | 55 |  |
+
 ## May2021ChargeCodeManual.csv
 
 Records: 2,642
