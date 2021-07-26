@@ -5,7 +5,7 @@
 
 | File | Lines | Records |
 | ----- | ----- | ---- |
-|  May2021ChargeCodeManual.csv |  2749 |  2748 |
+|  May2021ChargeCodeManual-cleaned.csv |  2643 |  2748 |
 | ChargeCodeCSV2021-5-3.csv    |  8274 |  8270 |
 |  NCICCSV2021-5-3.csv         |   453 |   453 |
 | NCICModifiersCSV2021-5-3.csv | 19957 | 19957 |
